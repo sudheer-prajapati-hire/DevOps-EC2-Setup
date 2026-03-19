@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudheer DevOps Server Setup</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #1e1e2f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2rem;
+        }
+        section {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #1e1e2f;
+        }
+        ul {
+            line-height: 1.6;
+        }
+        code {
+            background-color: #eee;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+        footer {
+            text-align: center;
+            margin: 20px 0;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sudheer's DevOps EC2 Server Setup</h1>
+        <p>Ubuntu + NGINX + Firewall + SSH Hardening + Monitoring</p>
+    </header>
+
+    <section>
+        <h2>1. Users & SSH Setup</h2>
+        <ul>
+            <li>Created a secure user: <code>devuser</code></li>
+            <li>Configured SSH key-based login for <code>devuser</code></li>
+            <li>Disabled root login and password authentication</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>2. Permissions & Ownership</h2>
+        <ul>
+            <li>Set file/folder permissions using <code>chmod</code></li>
+            <li>Transferred ownership with <code>chown</code> to devuser</li>
+            <li>Ensured web files are secure and editable by the correct user</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>3. Firewall & Security</h2>
+        <ul>
+            <li>Configured UFW firewall</li>
+            <li>Allowed only necessary ports: SSH, HTTP, HTTPS</li>
+            <li>Verified active firewall rules</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>4. Services Management</h2>
+        <ul>
+            <li>Installed and started <code>NGINX</code></li>
+            <li>Enabled NGINX to auto-start on boot</li>
+            <li>Monitored NGINX service with <code>systemctl status nginx</code></li>
+            <li>(Optional) Installed MySQL and secured it</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>5. System Performance Monitoring</h2>
+        <ul>
+            <li>Monitored CPU & processes with <code>top</code> & <code>htop</code></li>
+            <li>Checked disk usage with <code>df -h</code></li>
+            <li>Checked RAM usage with <code>free -h</code></li>
+            <li>Viewed network connections with <code>ss -tuln</code></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Project by Sudheer | EC2 Ubuntu Server DevOps Demo</p>
+    </footer>
+</body>
+</html>
